@@ -6,7 +6,7 @@
       <b>
         Hello There
       <br>
-        I'm qvertick, a DevOps 🐧
+        I'm qvertick, a Junior IT Engineer 🐧
       </b>
       <br>
         <image src="https://readme-typing-svg.herokuapp.com?font=JetBrainsMono+Nerd+Font&size=14&pause=1000&color=7A95C9&center=true&width=435&lines=Make+it+simple+but+I'm+a+really+complicated+person.">
@@ -22,7 +22,7 @@
 
 ### Languages & Tools 
 
-[![My Skills](https://skillicons.dev/icons?i=linux,bash,python,gitlab,githubactions,net,git,docker)]()
+[![My Skills](https://skillicons.dev/icons?i=linux,bash,gitlab,githubactions,net,git,docker)]()
 
 ### 
 
