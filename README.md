@@ -22,7 +22,7 @@
 
 ### Languages & Tools 
 
-[![My Skills](https://skillicons.dev/icons?i=linux,bash,gitlab,githubactions,net,git,docker)]()
+[![My Skills](https://skillicons.dev/icons?i=linux,bash,gitlab,githubactions,mysql,net,git,docker)]()
 
 ### 
 
